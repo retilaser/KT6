@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>КТ6</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="page">
+    <!-- шапка -->
+    <header class="header">
+      <div class="logo">Панель</div>
+      <nav class="nav">
+        <a href="#" class="nav-link active">Статистика</a>
+        <a href="#" class="nav-link">Заказы</a>
+        <a href="#" class="nav-link">Настройки</a>
+      </nav>
+    </header>
+
+    <!-- боковая панель с фильтрами -->
+    <aside class="sidebar">
+      <div class="sidebar-badge">Период отчёта</div>
+      <ul class="filter-list">
+        <li><a href="#" class="filter-link active">За сегодня</a></li>
+        <li><a href="#" class="filter-link">За 7 дней</a></li>
+        <li><a href="#" class="filter-link">За текущий месяц</a></li>
+        <li><a href="#" class="filter-link">За квартал</a></li>
+        <li><a href="#" class="filter-link">Все каналы продаж</a></li>
+      </ul>
+    </aside>
+
+    <!-- основной контент - сетка виджетов -->
+    <main class="main">
+      <section class="catalog">
+        
+        <!-- виджет 1: выручка (Featured, span 2) и SVG-график -->
+        <article class="card card-featured">
+          <div class="card-header">
+            <h2 class="card-title">Общая выручка</h2>
+            <span class="trend-up">+20%</span>
+          </div>
+          <p class="card-desc">Динамика поступлений по оплаченным заказам, с учётом возвратов за выбранный период.</p>
+          
+          <svg class="card-chart" xmlns="http://w3.org" viewBox="0 0 400 220" width="400" height="220" role="img" aria-label="График роста выручки">
+            <rect width="400" height="220" rx="12" fill="#f8fafc"/>
+            <line x1="50" y1="175" x2="360" y2="175" stroke="#cbd5e1" stroke-width="2"/>
+            <line x1="50" y1="35" x2="50" y2="175" stroke="#cbd5e1" stroke-width="2"/>
+            <rect x="85" y="135" width="36" height="40" rx="4" fill="#93c5fd"/>
+            <rect x="150" y="108" width="36" height="67" rx="4" fill="#60a5fa"/>
+            <rect x="215" y="76" width="36" height="99" rx="4" fill="#3b82f6"/>
+            <rect x="280" y="48" width="36" height="127" rx="4" fill="#2563eb"/>
+            <polyline points="103,122 168,94 233,62 298,34" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <polygon points="310,28 294,29 301,41" fill="#16a34a"/>
+          </svg>
+
+          <div class="card-footer">
+            <span class="card-metric">1.000.000₽</span>
+            <div class="card-actions">
+              <a href="#" class="btn btn-outline">Отчёт</a>
+              <button class="btn btn-primary">Выгрузить</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- виджет 2 - новые заказы -->
+        <article class="card">
+          <div class="card-header">
+            <h2 class="card-title">Новые заказы</h2>
+            <span class="trend-up">+15%</span>
+          </div>
+          <p class="card-desc">Оформленные корзины, ожидающие подтверждения менеджером.</p>
+          <div class="card-footer">
+            <span class="card-metric">500 шт</span>
+            <a href="#" class="btn btn-outline">Перейти</a>
+          </div>
+        </article>
+
+        <!-- виджет 3 - средний чек -->
+        <article class="card">
+          <div class="card-header">
+            <h2 class="card-title">Средний чек</h2>
+            <span class="trend-up">+5%</span>
+          </div>
+          <p class="card-desc">Средняя сумма одной транзакции по всем категориям товаров.</p>
+          <div class="card-footer">
+            <span class="card-metric">4 500 ₽</span>
+            <a href="#" class="btn btn-outline">Детали</a>
+          </div>
+        </article>
+
+        <!-- виджет 4 - конверсия сайта, блок со случайными числами вместо второго фото -->
+        <article class="card">
+          <div class="card-header">
+            <h2 class="card-title">Конверсия</h2>
+            <span class="trend-up">+1%</span>
+          </div>
+          <p class="card-desc">Доля посетителей, совершивших целевое действие или покупку.</p>
+          
+          <div class="card-numbers">
+            <span>15000</span>
+            <span>500</span>
+            <span>50</span>
+          </div>
+
+          <div class="card-footer">
+            <span class="card-metric">5%</span>
+            <button class="btn btn-primary">Воронка</button>
+          </div>
+        </article>
+
+        <!-- виджет 5 - активные клиенты -->
+        <article class="card">
+          <div class="card-header">
+            <h2 class="card-title">Активные клиенты</h2>
+            <span class="trend-up">+250</span>
+          </div>
+          <p class="card-desc">Пользователи с повторными покупками за последние 30 дней.</p>
+          <div class="card-footer">
+            <span class="card-metric">2 500</span>
+            <a href="#" class="btn btn-outline">База</a>
+          </div>
+        </article>
+
+        <!-- виджет 6: возвраты и отмены -->
+        <article class="card">
+          <div class="card-header">
+            <h2 class="card-title">Возвраты</h2>
+            <span class="trend-up">-1.5%</span>
+          </div>
+          <p class="card-desc">Отменённые заказы до передачи в службу доставки.</p>
+          <div class="card-footer">
+            <span class="card-metric">15 шт</span>
+            <a href="#" class="btn btn-outline">Причины</a>
+          </div>
+        </article>
+
+      </section>
+    </main>
+
+    <!-- подвал -->
+    <footer class="footer">
+      <span>Дашборд панель</span>
+      <span>Поддержка: example@mail.ru</span>
+      <span>8 228 228 28 28</span>
+    </footer>
+  </div>
+
+</body>
+</html>
